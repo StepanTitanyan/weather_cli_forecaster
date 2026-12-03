@@ -44,7 +44,7 @@ The user enters a location name, and the app uses the OpenWeather Geocoding API 
 The app also stores API responses in a local cache file, so repeated requests for the same location do not always call the API again.
 
 ## Notes
-The real .env file is included in the repository, please do not share (for security reasons).
+The .env does not include the API key, please fill before use. https://openweathermap.org/
 
 ## How to use
 
