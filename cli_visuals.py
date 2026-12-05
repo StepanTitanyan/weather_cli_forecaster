@@ -14,7 +14,10 @@ def choose_location():
             if isinstance(choices, dict) and choices.get("error"):
                 print("Error:", choices.get("message"))
                 continue
-            if choices:
+            count = 0
+            for x, example in enumerate(choices):
+                count = count + 1
+            if choices and count != 1:
                 print("Please clarify the location")
                 for x, example in enumerate(choices):
                     print(f"{x + 1}: {example.get('name')} {example.get('state', '').strip()}, {example.get('country')}")
@@ -30,7 +33,7 @@ def choose_location():
 
                     print("-Please choose a valid entry-")
             else:
-                return
+                return choices[0].get("lat"), choices[0].get("lon")
         else:
             print("-Not a valid Location, Please try again-")
 
