@@ -5,7 +5,7 @@ from forecast_cleaner import output_forecast_ready
 
 def main():
     print("\n" + "="*37)
-    print("||     🌤️  Weather Forecast CLI    ||")
+    print("||     🌤️  Weather Forecast CLI     ||")
     print("|| Current Weather • Forecast • AQI||")
     print("="*37)
 
